@@ -174,7 +174,7 @@ def merge_hparams(policy: dict, hparams: dict):
         dict: Policy config dict after adding ``hparams``.
     """
     op = PIPELINES.get(policy['type'])
-    assert op is not None, f'Invalid policy type "{policy["type"]}".'
+    assert op is not None, f'Invalid policy type "{policy['type']}".'
     for key, value in hparams.items():
         if policy.get(key, None) is not None:
             continue

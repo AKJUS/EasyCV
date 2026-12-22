@@ -349,7 +349,7 @@ class PredictorV2(object):
     def _sync_cfg_predict(self, predict_cfg):
         if predict_cfg.get('type', None) is not None:
             assert predict_cfg[
-                'type'] == self.__class__.__name__, f'Predictor name is not equal {predict_cfg["type"]} != {self.__class__.__name__}'
+                'type'] == self.__class__.__name__, f'Predictor name is not equal {predict_cfg['type']} != {self.__class__.__name__}'
         for k, v in predict_cfg.items():
             if k == 'type':
                 continue
