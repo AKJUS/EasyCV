@@ -86,9 +86,9 @@ def convert_crowdhuman(ann_dir, save_dir, mode='train'):
         os.makedirs(save_dir)
     mmcv.dump(outputs, osp.join(save_dir, f'crowdhuman_{mode}.json'))
     print(f'-----CrowdHuman {mode} set------')
-    print(f'total {records["img_id"] - 1} images')
+    print(f'total {records['img_id'] - 1} images')
     if mode != 'test':
-        print(f'{records["ann_id"] - 1} pedestrians are annotated.')
+        print(f'{records['ann_id'] - 1} pedestrians are annotated.')
     print('-----------------------')
 
 
